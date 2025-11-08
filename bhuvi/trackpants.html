@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Pants - TrendWear</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">TrendWear</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="tshirts.html">T-Shirts</a></li>
+          <li class="nav-item"><a class="nav-link active" href="trackpants.html">Track Pants</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Track Pants Section -->
+  <section class="py-5">
+    <div class="container">
+      <h1 class="text-center mb-5">Track Pants Collection</h1>
+      <div class="row g-4">
+        <!-- Product 1 -->
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <img src="img/Casual Jogger Track Pant.avif" class="card-img-top" alt="Casual Track Pant">
+            <div class="card-body text-center">
+              <h5 class="card-title">Casual Jogger Track Pant</h5>
+              <p class="card-text text-muted">₹899</p>
+              <button class="btn btn-dark">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <img src="img/Sport Fit Track Pant.avif" class="card-img-top" alt="Sport Track Pant">
+            <div class="card-body text-center">
+              <h5 class="card-title">Sport Fit Track Pant</h5>
+              <p class="card-text text-muted">₹999</p>
+              <button class="btn btn-dark">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <img src="img/Slim Fit Track Pant.jpg" class="card-img-top" alt="Slim Fit Track Pant">
+            <div class="card-body text-center">
+              <h5 class="card-title">Slim Fit Track Pant</h5>
+              <p class="card-text text-muted">₹1,099</p>
+              <button class="btn btn-dark">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <img src="img/Cotton Comfort Track Pant.webp" class="card-img-top" alt="Cotton Track Pant">
+            <div class="card-body text-center">
+              <h5 class="card-title">Cotton Comfort Track Pant</h5>
+              <p class="card-text text-muted">₹799</p>
+              <button class="btn btn-dark">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 TrendWear. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Add to Cart Modal -->
+<div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-dark text-white">
+        <h5 class="modal-title" id="cartModalLabel">Added to Cart 🛒</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <p class="mb-0">Your item has been successfully added to the cart!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Continue Shopping</button>
+        <button type="button" class="btn btn-dark">Go to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  $(document).ready(function() {
+    $('.btn.btn-dark').click(function() {
+      $('#cartModal').modal('show');
+    });
+  });
+</script>
+
+
+
+
+</body>
+</html>
